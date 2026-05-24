@@ -1,0 +1,15 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 6aaef5e9-0c9c-48d5-9e26-d987f0265c82
+  title: food of the future 
+  # description:
+  # keywords: []
+  authors: [sigma]
+  github: https://github.com/zarchkouki-ui/muscular_mice
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
